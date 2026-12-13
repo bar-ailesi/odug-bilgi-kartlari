@@ -130,3 +130,5 @@ Yanlış ya da eksik bir bilgi gördüyseniz bir Issue açın. Yeni kart öneril
 Hazırlayan: **Bar Ailesi** · Bar Evreni · insanlara yardım için geliştirilen Türkçe yapay zekâ · [@bar.evreni](https://www.instagram.com/bar.evreni/)
 
 Diğer araçlar: [Odug](https://bar-ailesi.github.io/odug/) · [Türkçe Okunuş Sözlüğü](https://github.com/bar-ailesi/turkce-okunus-sozlugu) · [Türkçe Seslendirme Denetçisi](https://github.com/bar-ailesi/turkce-seslendirme-denetcisi)
+
+Bar Ailesi'nin bütün araçları: **[bar-ailesi.github.io](https://bar-ailesi.github.io/)**
